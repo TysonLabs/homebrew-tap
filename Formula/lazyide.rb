@@ -1,16 +1,16 @@
 class Lazyide < Formula
   desc "Lightweight terminal-native IDE built with Rust and ratatui"
   homepage "https://github.com/TysonLabs/lazyide"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/TysonLabs/lazyide/releases/download/v0.5.0/lazyide-macos-aarch64.tar.gz"
-      sha256 "7e0c7954128bd7d26d85f3bb79943ba563e955533ca2f98e8e95bee6d1d93a84"
+      url "https://github.com/TysonLabs/lazyide/releases/download/v0.5.1/lazyide-macos-aarch64.tar.gz"
+      sha256 "d8c2fb249c9af531a75fd37fc6f96be0b70bd26127c207b60357e7015cf6cef8"
     else
-      url "https://github.com/TysonLabs/lazyide/releases/download/v0.5.0/lazyide-macos-x86_64.tar.gz"
-      sha256 "c5ea4ffda00b62511a78dcbd180944b4556e8c2eff711368c6739f905d013b95"
+      url "https://github.com/TysonLabs/lazyide/releases/download/v0.5.1/lazyide-macos-x86_64.tar.gz"
+      sha256 "8612af3f96439c84a8617b8e9e1a1ce1739c3b36e4ba3d067df828199c1b7fca"
     end
   end
 
