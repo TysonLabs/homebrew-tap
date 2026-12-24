@@ -6,7 +6,6 @@ Homebrew formulae for [TysonLabs](https://github.com/TysonLabs) projects.
 
 ```bash
 brew tap TysonLabs/tap
-brew install atlaskb
 brew install lazyide
 ```
 
@@ -14,5 +13,4 @@ brew install lazyide
 
 | Formula | Description |
 |---------|-------------|
-| [atlaskb](https://github.com/TysonLabs/atlaskb) | Organizational code knowledge base CLI |
 | [lazyide](https://github.com/TysonLabs/lazyide) | Lightweight terminal-native IDE built with Rust and ratatui |
